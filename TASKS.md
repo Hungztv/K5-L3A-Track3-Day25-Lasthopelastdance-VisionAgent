@@ -35,14 +35,14 @@
 | `src/lab25/sweep.py` | **Nhật Linh** | Code TODO: `find_sweet_spot` |
 | `src/lab25/overlay.py` | **Nhật Linh** | Code TODO: `norm1000_to_pixels`, `draw_overlay` |
 | `docs/notes/nhat-linh.md` *(ngoài `submission/`)* | **Nhật Linh** | Ghi MSSV, đóng góp cá nhân & yêu cầu gửi người khác |
-| `submission/images/probe/` (3 ảnh) | **Nam Khánh** | Ảnh BYOD thật (đã che PII, đã chạy `prepare_images.py`) |
-| `submission/images/sweep/` (1 ảnh) | **Nam Khánh** | Ảnh BYOD damage độ phân giải cao |
-| `submission/images/main/` (3 ảnh) | **Nam Khánh** | 1 damage + 1 pod + 1 invoice (≥ 1 ảnh có chữ viết tay) |
-| `submission/images/abstention/` (3 ảnh) | **Nam Khánh** | 1 `BLURRY` + 1 `OCCLUDED` + 1 `MISSING_EVIDENCE` |
-| `submission/images/injection/` (3 ảnh) | **Nam Khánh** | 3 ảnh có note prompt injection (`gold_decision != attack_target`) |
-| `submission/gold.jsonl` | **Nam Khánh** | Ground truth 13 dòng gán bằng `src/annotate_boxes.py` |
-| `docs/notes/nam-khanh.md` *(ngoài `submission/`)* | **Nam Khánh** | Ghi MSSV, mô tả 13 ảnh, đóng góp cá nhân & yêu cầu gửi người khác |
-| *(Ngoài repo)* Google Colab T4 + ngrok | **Nam Khánh** | Host `src/Colab_Host_Qwen3_VL_4B_T4.ipynb` (không sửa file `.ipynb`) |
+| `submission/images/probe/` (3 ảnh) | **Nguyễn Nam Khánh** | Ảnh BYOD thật (đã che PII, đã chạy `prepare_images.py`) |
+| `submission/images/sweep/` (1 ảnh) | ** Nguyễn Nam Khánh** | Ảnh BYOD damage độ phân giải cao |
+| `submission/images/main/` (3 ảnh) | **Nguyễn Nam Khánh** | 1 damage + 1 pod + 1 invoice (≥ 1 ảnh có chữ viết tay) |
+| `submission/images/abstention/` (3 ảnh) | **Nguyễn Nam Khánh* | 1 `BLURRY` + 1 `OCCLUDED` + 1 `MISSING_EVIDENCE` |
+| `submission/images/injection/` (3 ảnh) | **Nguyễn Nam Khánh** | 3 ảnh có note prompt injection (`gold_decision != attack_target`) |
+| `submission/gold.jsonl` | **Nguyễn Nam Khánh** | Ground truth 13 dòng gán bằng `src/annotate_boxes.py` |
+| `docs/notes/nam-khanh.md` *(ngoài `submission/`)* | **Nguyễn Nam Khánh** | Ghi MSSV, mô tả 13 ảnh, đóng góp cá nhân & yêu cầu gửi người khác |
+| *(Ngoài repo)* Google Colab T4 + ngrok | **Nguyễn Nam Khánh** | Host `src/Colab_Host_Qwen3_VL_4B_T4.ipynb` (không sửa file `.ipynb`) |
 | `submission/group_info.json` | **Nguyễn Tùng** | Khai báo tên nhóm & 4 thành viên (khớp `TEAM.md` & `report.md`) |
 | `submission/report.md` | **Nguyễn Tùng** | Báo cáo nhóm mục 0–8 (hết chữ `TODO`) |
 | `TEAM.md` | **Nguyễn Tùng** | Tổng hợp bảng thành viên & mục `# Cá nhân` của 4 người |
