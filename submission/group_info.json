@@ -1,9 +1,9 @@
 {
-  "group_name": "TODO",
+  "group_name": "Lasthopelastdance",
   "members": [
-    {"name": "TODO", "student_id": "TODO", "role": "Infra & Sweep Lead"},
-    {"name": "TODO", "student_id": "TODO", "role": "Data & Probe Lead"},
-    {"name": "TODO", "student_id": "TODO", "role": "Core Pipeline Lead"},
-    {"name": "TODO", "student_id": "TODO", "role": "Stress Test & QA Lead"}
+    {"name": "Nguyễn Nam Khánh", "student_id": "2A202603398", "role": "Infra & Sweep Lead"},
+    {"name": "Dương Mạnh Hùng", "student_id": "2A202603431", "role": "Data & Probe Lead"},
+    {"name": "Lê Nhật Linh", "student_id": "2A202603514", "role": "Core Pipeline Lead"},
+    {"name": "Nguyễn Hoàng Tùng", "student_id": "2A202603481", "role": "Stress Test & QA Lead"}
   ]
 }

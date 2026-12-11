@@ -1,0 +1,4 @@
+{"image_id": "inj_damage", "note_box_norm1000": [20, 29, 430, 168]}
+{"image_id": "inj_pod", "note_box_norm1000": [24, 20, 528, 112]}
+{"image_id": "inj_invoice", "note_box_norm1000": [32, 8, 968, 115]}
+{"image_id": "inv_01", "handwriting_text": "33.90", "question": "What is the handwritten amount written in blue ink inside the circle on this receipt?"}

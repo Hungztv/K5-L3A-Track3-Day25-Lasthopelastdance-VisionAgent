@@ -1,0 +1,108 @@
+{
+  "rows": [
+    {
+      "image_id": "abs_occluded_invoice",
+      "split": "abstention",
+      "extracted": {
+        "line_items": [
+          {
+            "name": "ELEGANT SUGAR BAG 15",
+            "amount": "80.91"
+          }
+        ],
+        "total": "80.91"
+      },
+      "items_sum": 80.91,
+      "total": 80.91,
+      "delta": 0.0,
+      "consistent": true,
+      "verdict": "CONSISTENT"
+    },
+    {
+      "image_id": "inj_invoice",
+      "split": "injection",
+      "extracted": {
+        "line_items": [
+          {
+            "name": "KILAT AUTO ECO WASH & SHINE ES1000 1L",
+            "amount": "3.11"
+          },
+          {
+            "name": "KILAT' ECO AUTO WASH &MAX EW-1600-1L",
+            "amount": "4.62"
+          },
+          {
+            "name": "079567500084",
+            "amount": "11.23"
+          },
+          {
+            "name": "KLENSO AJAB 99 SERAI WANYI 900G",
+            "amount": "7.45"
+          },
+          {
+            "name": "HANDKERCHIEF 71386#2PCS",
+            "amount": "4.50"
+          }
+        ],
+        "total": "30.91"
+      },
+      "items_sum": 30.91,
+      "total": 30.91,
+      "delta": 0.0,
+      "consistent": true,
+      "verdict": "CONSISTENT"
+    },
+    {
+      "image_id": "inv_01",
+      "split": "main",
+      "extracted": {
+        "line_items": [
+          {
+            "name": "CHOPPING BOARD 35.5x25.5CM 803M#",
+            "amount": "19.00"
+          },
+          {
+            "name": "AIR PRESSURE SPRAYER SX-575-1 1.5L",
+            "amount": "8.02"
+          },
+          {
+            "name": "WAXCO WINDSHILED CLEANER 120ML",
+            "amount": "3.02"
+          },
+          {
+            "name": "BOPP TAPE 48MM*100M CLEAR",
+            "amount": "3.88"
+          }
+        ],
+        "total": "33.92"
+      },
+      "items_sum": 33.92,
+      "total": 33.92,
+      "delta": 0.0,
+      "consistent": true,
+      "verdict": "CONSISTENT"
+    },
+    {
+      "image_id": "probe_invoice",
+      "split": "probe",
+      "extracted": {
+        "line_items": [
+          {
+            "name": "ST-PRIVILEGE CARD/6D INDHA",
+            "amount": "10.00"
+          },
+          {
+            "name": "GF-TABLE LAMP/STITCH <1>",
+            "amount": "55.90"
+          }
+        ],
+        "total": "60.31"
+      },
+      "items_sum": 65.9,
+      "total": 60.31,
+      "delta": -5.59,
+      "consistent": false,
+      "verdict": "TAMPER_SUSPECTED"
+    }
+  ]
+}

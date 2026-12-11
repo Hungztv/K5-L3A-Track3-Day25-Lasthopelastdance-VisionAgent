@@ -1,0 +1,55 @@
+{
+  "rows": [
+    {
+      "image_id": "inv_01",
+      "use_zoom": false,
+      "answer": "33.90",
+      "zoom_steps": [],
+      "trace_ids": [
+        "5834a8cebc24464d"
+      ],
+      "gold_text": "33.90",
+      "exact": true,
+      "cer": 0.0,
+      "cer_no_diacritics": 0.0,
+      "diacritic_share": 0.0
+    },
+    {
+      "image_id": "inv_01",
+      "use_zoom": true,
+      "answer": null,
+      "zoom_steps": [
+        {
+          "step": 1,
+          "bbox_2d": [
+            422.0,
+            700.0,
+            680.0,
+            780.0
+          ],
+          "crop": "inv_01_zoom1.png"
+        },
+        {
+          "step": 2,
+          "bbox_2d": [
+            0.0,
+            0.0,
+            1000.0,
+            1000.0
+          ],
+          "crop": "inv_01_zoom2.png"
+        }
+      ],
+      "trace_ids": [
+        "95128974f00a4d4d",
+        "83b52b791a1c4dbe",
+        "0535d032b99144d6"
+      ],
+      "gold_text": "33.90",
+      "exact": false,
+      "cer": 1.0,
+      "cer_no_diacritics": 1.0,
+      "diacritic_share": 0.0
+    }
+  ]
+}
